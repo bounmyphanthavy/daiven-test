@@ -214,7 +214,7 @@ function initReveal() {
    Contact form validation (opens the visitor's email client)
    ========================================================================== */
 const CONTACT_EMAIL = "bounmyphanthavy@gmail.com";
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const EMAIL_PATTERN = /^[\w.!#$%&'*+/=?^`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/;
 
 function validateField(field) {
   const value = field.value.trim();
