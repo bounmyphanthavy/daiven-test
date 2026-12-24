@@ -1049,6 +1049,7 @@ svg {
   .nav__menu.open {
     clip-path: circle(150% at 100% 0);
     visibility: visible;
+    transition: clip-path 0.5s ease-in-out, visibility 0s;
   }
 
   .nav__link {
