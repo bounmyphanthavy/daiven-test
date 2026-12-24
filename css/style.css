@@ -1034,13 +1034,17 @@ svg {
     height: calc(100dvh - var(--header-h));
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     gap: 2.5rem;
+    padding: 2rem 0;
+    overflow-y: auto;
     background: var(--bg);
     clip-path: circle(0 at 100% 0);
     visibility: hidden;
     transition: clip-path 0.5s ease-in-out, visibility 0.5s;
   }
+
+  .nav__menu li:first-child { margin-top: auto; }
+  .nav__menu li:last-child { margin-bottom: auto; }
 
   .nav__menu.open {
     clip-path: circle(150% at 100% 0);
