@@ -55,11 +55,18 @@ function initNav() {
     document.body.classList.toggle("no-scroll", open);
   };
 
-  toggle.addEventListener("click", () => setOpen(!menu.classList.contains("open")));
+  toggle.addEventListener("click", () => {
+    const open = !menu.classList.contains("open");
+    setOpen(open);
+    if (open) $(".nav__link", menu).focus();
+  });
   $$(".nav__link", menu).forEach((link) => link.addEventListener("click", () => setOpen(false)));
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && menu.classList.contains("open")) setOpen(false);
+    if (e.key === "Escape" && menu.classList.contains("open")) {
+      setOpen(false);
+      toggle.focus();
+    }
   });
 
   window.matchMedia("(min-width: 769px)").addEventListener("change", (e) => {
