@@ -259,8 +259,6 @@ function initContactForm() {
     window.location.href = mailto;
     status.textContent = "ขอบคุณครับ! กำลังเปิดโปรแกรมอีเมลของคุณเพื่อส่งข้อความ";
     status.classList.add("success");
-    form.reset();
-    fields.forEach((f) => f.removeAttribute("aria-invalid"));
   });
 }
 
