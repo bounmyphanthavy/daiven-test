@@ -8,10 +8,27 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
 /* ==========================================================================
    Theme toggle (persisted in localStorage)
    ========================================================================== */
+const storage = {
+  get(key) {
+    try {
+      return localStorage.getItem(key);
+    } catch {
+      return null;
+    }
+  },
+  set(key, value) {
+    try {
+      localStorage.setItem(key, value);
+    } catch {
+      /* storage unavailable: theme simply won't persist */
+    }
+  },
+};
+
 function initTheme() {
   const root = document.documentElement;
   const toggle = $("#theme-toggle");
-  const stored = localStorage.getItem("theme");
+  const stored = storage.get("theme");
   const systemLight = window.matchMedia("(prefers-color-scheme: light)").matches;
 
   root.dataset.theme = stored || (systemLight ? "light" : "dark");
@@ -19,7 +36,7 @@ function initTheme() {
   toggle.addEventListener("click", () => {
     const next = root.dataset.theme === "dark" ? "light" : "dark";
     root.dataset.theme = next;
-    localStorage.setItem("theme", next);
+    storage.set("theme", next);
   });
 }
 
