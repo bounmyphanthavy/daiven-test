@@ -260,7 +260,7 @@ function initContactForm() {
     }
 
     const data = Object.fromEntries(new FormData(form));
-    const body = `${data.message}\n\n— ${data.name} (${data.email})`;
+    const body = `${data.message}\n\n— ${data.name} (${data.email})`.replace(/\r?\n/g, "\r\n");
     const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(body)}`;
 
     window.location.href = mailto;
