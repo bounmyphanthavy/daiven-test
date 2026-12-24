@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio ส่วนตัวของ Bounmy Phanthavy — Web Developer" />
+  <title>Bounmy Phanthavy | Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo">Bounmy<span>.</span></a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="สลับธีมสว่าง/มืด">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="scroll-progress" id="scroll-progress"></div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section class="hero section" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+      </div>
+
+      <div class="hero__container container">
+        <div class="hero__content">
+          <p class="hero__greeting reveal">สวัสดีครับ ผมชื่อ</p>
+          <h1 class="hero__title reveal" data-delay="100">Bounmy <span class="gradient-text">Phanthavy</span></h1>
+          <h2 class="hero__subtitle reveal" data-delay="200">
+            <span class="typed" id="typed"></span><span class="cursor" aria-hidden="true">|</span>
+          </h2>
+          <p class="hero__text reveal" data-delay="300">
+            ผมชอบสร้างเว็บไซต์ที่สวยงาม ใช้งานง่าย และทำงานได้รวดเร็วบนทุกอุปกรณ์
+            มุ่งเน้นการออกแบบที่ใส่ใจผู้ใช้และโค้ดที่สะอาด
+          </p>
+          <div class="hero__buttons reveal" data-delay="400">
+            <a href="#contact" class="btn btn--primary">ติดต่อผม</a>
+            <a href="#about" class="btn btn--outline">เกี่ยวกับผม</a>
+          </div>
+          <ul class="socials reveal" data-delay="500">
+            <li><a href="https://github.com/bounmyphanthavy" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"/></svg>
+            </a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg>
+            </a></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal reveal--zoom" data-delay="300">
+          <div class="avatar">
+            <div class="avatar__ring"></div>
+            <div class="avatar__img" aria-hidden="true">BP</div>
+            <span class="badge badge--1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg> Frontend</span>
+            <span class="badge badge--2"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.59 7.59"/><circle cx="11" cy="11" r="2"/></svg> UI/UX</span>
+            <span class="badge badge--3"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> Fast</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="เลื่อนลงไปยังส่วน About">
+        <span class="scroll-down__mouse"><span class="scroll-down__wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">About Me</span>
+          <h2 class="section__title">เกี่ยวกับ<span class="gradient-text">ผม</span></h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal reveal--left">
+            <h3>Web Developer ผู้หลงใหลในการสร้างสรรค์</h3>
+            <p>
+              ผมเป็นนักพัฒนาเว็บที่ชื่นชอบการเปลี่ยนไอเดียให้กลายเป็นผลงานจริง
+              มีประสบการณ์ในการพัฒนาเว็บไซต์ด้วย HTML, CSS, JavaScript และเฟรมเวิร์กสมัยใหม่
+            </p>
+            <p>
+              ผมให้ความสำคัญกับรายละเอียด ประสิทธิภาพ และประสบการณ์ผู้ใช้
+              พร้อมเรียนรู้เทคโนโลยีใหม่ ๆ อยู่เสมอเพื่อพัฒนาตัวเองอย่างต่อเนื่อง
+            </p>
+            <ul class="about__info">
+              <li><strong>ชื่อ:</strong> Bounmy Phanthavy</li>
+              <li><strong>อีเมล:</strong> bounmyphanthavy@gmail.com</li>
+              <li><strong>ที่อยู่:</strong> Vientiane, Laos</li>
+              <li><strong>สถานะ:</strong> <span class="status">พร้อมรับงาน</span></li>
+            </ul>
+          </div>
+
+          <div class="about__stats">
+            <div class="stat-card reveal" data-delay="0">
+              <span class="stat-card__num" data-count="3">0</span><span class="stat-card__plus">+</span>
+              <p>ปีประสบการณ์</p>
+            </div>
+            <div class="stat-card reveal" data-delay="100">
+              <span class="stat-card__num" data-count="25">0</span><span class="stat-card__plus">+</span>
+              <p>โปรเจกต์ที่สำเร็จ</p>
+            </div>
+            <div class="stat-card reveal" data-delay="200">
+              <span class="stat-card__num" data-count="15">0</span><span class="stat-card__plus">+</span>
+              <p>ลูกค้าที่พึงพอใจ</p>
+            </div>
+            <div class="stat-card reveal" data-delay="300">
+              <span class="stat-card__num" data-count="10">0</span><span class="stat-card__plus">+</span>
+              <p>เทคโนโลยีที่ใช้</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">My Skills</span>
+          <h2 class="section__title">ทักษะ<span class="gradient-text">ของผม</span></h2>
+        </header>
+
+        <div class="skills">
+          <div class="skills__group reveal reveal--left">
+            <h3 class="skills__heading">Frontend</h3>
+            <div class="skill">
+              <div class="skill__info"><span>HTML5</span><span class="skill__percent">95%</span></div>
+              <div class="skill__bar"><span class="skill__fill" data-level="95"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>CSS3 / Sass</span><span class="skill__percent">90%</span></div>
+              <div class="skill__bar"><span class="skill__fill" data-level="90"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>JavaScript</span><span class="skill__percent">85%</span></div>
+              <div class="skill__bar"><span class="skill__fill" data-level="85"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>React</span><span class="skill__percent">75%</span></div>
+              <div class="skill__bar"><span class="skill__fill" data-level="75"></span></div>
+            </div>
+          </div>
+
+          <div class="skills__group reveal reveal--right">
+            <h3 class="skills__heading">Backend &amp; Tools</h3>
+            <div class="skill">
+              <div class="skill__info"><span>Node.js</span><span class="skill__percent">70%</span></div>
+              <div class="skill__bar"><span class="skill__fill" data-level="70"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>Git &amp; GitHub</span><span class="skill__percent">85%</span></div>
+              <div class="skill__bar"><span class="skill__fill" data-level="85"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>UI/UX Design (Figma)</span><span class="skill__percent">80%</span></div>
+              <div class="skill__bar"><span class="skill__fill" data-level="80"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__info"><span>SQL / Database</span><span class="skill__percent">65%</span></div>
+              <div class="skill__bar"><span class="skill__fill" data-level="65"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="tech-list">
+          <li class="tech reveal" data-delay="0">HTML</li>
+          <li class="tech reveal" data-delay="50">CSS</li>
+          <li class="tech reveal" data-delay="100">JavaScript</li>
+          <li class="tech reveal" data-delay="150">TypeScript</li>
+          <li class="tech reveal" data-delay="200">React</li>
+          <li class="tech reveal" data-delay="250">Node.js</li>
+          <li class="tech reveal" data-delay="300">Git</li>
+          <li class="tech reveal" data-delay="350">Figma</li>
+          <li class="tech reveal" data-delay="400">Tailwind</li>
+          <li class="tech reveal" data-delay="450">MySQL</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__tag">Contact</span>
+          <h2 class="section__title">ติดต่อ<span class="gradient-text">ผม</span></h2>
+          <p class="section__subtitle">มีโปรเจกต์หรือไอเดียที่น่าสนใจ? ส่งข้อความหาผมได้เลยครับ</p>
+        </header>
+
+        <div class="contact">
+          <ul class="contact__cards">
+            <li class="contact-card reveal reveal--left">
+              <span class="contact-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></span>
+              <div>
+                <h3>อีเมล</h3>
+                <a href="mailto:bounmyphanthavy@gmail.com">bounmyphanthavy@gmail.com</a>
+              </div>
+            </li>
+            <li class="contact-card reveal reveal--left" data-delay="100">
+              <span class="contact-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+              <div>
+                <h3>โทรศัพท์</h3>
+                <a href="tel:+8562000000000">+856 20 0000 0000</a>
+              </div>
+            </li>
+            <li class="contact-card reveal reveal--left" data-delay="200">
+              <span class="contact-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div>
+                <h3>ที่อยู่</h3>
+                <p>Vientiane, Laos</p>
+              </div>
+            </li>
+          </ul>
+
+          <form class="contact__form reveal reveal--right" id="contact-form" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <input type="text" id="name" name="name" placeholder=" " required minlength="2" autocomplete="name" />
+                <label for="name">ชื่อของคุณ</label>
+                <small class="form__error" aria-live="polite"></small>
+              </div>
+              <div class="form__group">
+                <input type="email" id="email" name="email" placeholder=" " required autocomplete="email" />
+                <label for="email">อีเมล</label>
+                <small class="form__error" aria-live="polite"></small>
+              </div>
+            </div>
+            <div class="form__group">
+              <input type="text" id="subject" name="subject" placeholder=" " required />
+              <label for="subject">หัวข้อ</label>
+              <small class="form__error" aria-live="polite"></small>
+            </div>
+            <div class="form__group">
+              <textarea id="message" name="message" rows="5" placeholder=" " required minlength="10"></textarea>
+              <label for="message">ข้อความ</label>
+              <small class="form__error" aria-live="polite"></small>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">
+              <span class="btn__text">ส่งข้อความ</span>
+            </button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Bounmy Phanthavy. All rights reserved.</p>
+      <a href="#home" class="footer__top">กลับขึ้นด้านบน ↑</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="กลับขึ้นด้านบน">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
